@@ -1,6 +1,4 @@
-{
-  "format": "fs-release-fingerprints/v1",
-  "releases": [
-    {"release":"v2026.12.01.1","fingerprint":"1bf72db3f3dbd3443a870dfc6f2e1386cfac1169054c71b06cf98c626ae1ad2f","signature":"v1.db122987ff649400.MEQCICEAiAldWK8lsBRJyrCQoUwD+F74ywzpCJVDIiOuinBMAiBLsvVCXk2UDjFdkVjDVZN3sngy+fIRSdUPVLpaGSMp3w==","publishedAt":"2026-12-01T00:18:27Z"}
-  ]
-}
+{"format":"fs-release-fingerprints/v1","releases":[
+{"release":"v2026.12.01.1","fingerprint":"1bf72db3f3dbd3443a870dfc6f2e1386cfac1169054c71b06cf98c626ae1ad2f","signature":"v1.db122987ff649400.MEQCICEAiAldWK8lsBRJyrCQoUwD+F74ywzpCJVDIiOuinBMAiBLsvVCXk2UDjFdkVjDVZN3sngy+fIRSdUPVLpaGSMp3w==","publishedAt":"2026-12-01T00:18:27Z"},
+{"release":"v2026.12.01.2","fingerprint":"8f870500e26c1cfa8770720596d15e7bb9fbee899665d3106aaf2e3b71beb42c","signature":"v1.db122987ff649400.MEYCIQDzoQ4xS1UeQt2vfrJPY9MFtscB2TjeFRhD4wucmb94UQIhALb39znfy0V91HKTHUMty/6+Xb0/hQS4Ipq+0CGdjTfp","publishedAt":"2026-12-01T14:06:36Z"}
+]}
