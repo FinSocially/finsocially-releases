@@ -1,4 +1,5 @@
 {
+  "format": "fs-release-fingerprints/v1",
   "releases": [
     {"release":"v2026.12.01.1","fingerprint":"1bf72db3f3dbd3443a870dfc6f2e1386cfac1169054c71b06cf98c626ae1ad2f","signature":"v1.db122987ff649400.MEQCICEAiAldWK8lsBRJyrCQoUwD+F74ywzpCJVDIiOuinBMAiBLsvVCXk2UDjFdkVjDVZN3sngy+fIRSdUPVLpaGSMp3w==","publishedAt":"2026-12-01T00:18:27Z"}
   ]
