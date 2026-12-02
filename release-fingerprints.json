@@ -1,5 +1,6 @@
 {"format":"fs-release-fingerprints/v1","releases":[
 {"release":"v2026.12.01.1","fingerprint":"1bf72db3f3dbd3443a870dfc6f2e1386cfac1169054c71b06cf98c626ae1ad2f","signature":"v1.db122987ff649400.MEQCICEAiAldWK8lsBRJyrCQoUwD+F74ywzpCJVDIiOuinBMAiBLsvVCXk2UDjFdkVjDVZN3sngy+fIRSdUPVLpaGSMp3w==","publishedAt":"2026-12-01T00:18:27Z"},
 {"release":"v2026.12.01.2","fingerprint":"8f870500e26c1cfa8770720596d15e7bb9fbee899665d3106aaf2e3b71beb42c","signature":"v1.db122987ff649400.MEYCIQDzoQ4xS1UeQt2vfrJPY9MFtscB2TjeFRhD4wucmb94UQIhALb39znfy0V91HKTHUMty/6+Xb0/hQS4Ipq+0CGdjTfp","publishedAt":"2026-12-01T14:06:36Z"},
-{"release":"v2026.12.01.3","fingerprint":"50dd50a714c64125ba49646207ff99967e1417e5bb27e0c89195da94b1909277","signature":"v1.db122987ff649400.MEYCIQDXLzkr4KrS7/RL4Hlk5Zjlrja6nS1y5vPCfePiS3f0ZgIhAPvPx4S3g0fcrc1ug2+uQrf82FwfUXbb822agNCv0mjD","publishedAt":"2026-12-01T23:33:42Z"}
+{"release":"v2026.12.01.3","fingerprint":"50dd50a714c64125ba49646207ff99967e1417e5bb27e0c89195da94b1909277","signature":"v1.db122987ff649400.MEYCIQDXLzkr4KrS7/RL4Hlk5Zjlrja6nS1y5vPCfePiS3f0ZgIhAPvPx4S3g0fcrc1ug2+uQrf82FwfUXbb822agNCv0mjD","publishedAt":"2026-12-01T23:33:42Z"},
+{"release":"v2026.12.02.1","fingerprint":"8a0e5ff06a8adac642f5e8a0e7a4064cf1d97bc0bbf9221e919c8c4e745473b1","signature":"v1.db122987ff649400.MEUCIDuIU17JkQmCOoeCxrbaVA/qKftm3V+gY05Om3lepMJoAiEAshe/X36a42blZXeS8y2sN0TgQ9kPB9DWNPwALuyfdD0=","publishedAt":"2026-12-02T23:09:58Z"}
 ]}
